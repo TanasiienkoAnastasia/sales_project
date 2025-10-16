@@ -1,0 +1,11 @@
+databricks-dev:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: hive_metastore
+      schema: analytics
+      host: "https://<your-workspace>.cloud.databricks.com"
+      http_path: "/sql/1.0/endpoints/<endpoint-id>"
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      threads: 4

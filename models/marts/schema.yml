@@ -1,0 +1,46 @@
+version: 2
+models:
+  - name: fct_sales
+    description: "Фактична таблиця продажів із часовими зонами, доходами та агентами (1 рядок = 1 reference_id)"
+    columns:
+      - name: reference_id
+        description: "Унікальний ідентифікатор продажу"
+        tests: [not_null, unique]
+      - name: source
+        description: "Канал продажу"
+        tests:
+          - accepted_values:
+              values: ['Chat','Call','Ticket','From Support','N/A']
+      - name: total_amount
+        tests:
+          - expression_is_true:
+              expression: "total_amount >= 0"
+      - name: total_rebill_amount
+        tests:
+          - expression_is_true:
+              expression: "total_rebill_amount >= 0"
+      - name: returned_amount
+        tests:
+          - expression_is_true:
+              expression: "returned_amount >= 0"
+      - name: discount_amount
+        tests:
+          - expression_is_true:
+              expression: "discount_amount >= 0"
+      - name: rebill_count
+        tests:
+          - expression_is_true:
+              expression: "rebill_count >= 0"
+      - name: revenue_incl_rebills_and_returns
+        tests:
+          - not_null
+          - expression_is_true:
+              expression: "revenue_incl_rebills_and_returns >= 0"
+      - name: order_date_utc
+        description: "Дата замовлення в UTC (обчислюється з Kyiv TZ)"
+      - name: return_date_utc
+        description: "Дата повернення в UTC (обчислюється з Kyiv TZ)"
+    tests:
+      - dbt_utils.expression_is_true:
+          name: non_negative_day_diff
+          expression: "days_between_return_and_order IS NULL OR days_between_return_and_order >= 0"

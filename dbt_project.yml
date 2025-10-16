@@ -1,0 +1,20 @@
+name: gyb_sales_project_full
+version: '1.0'
+config-version: 2
+profile: databricks-dev
+source-paths: ["models"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+data-paths: ["seeds"]
+target-path: "target"
+clean-targets: ["target", "dbt_modules"]
+models:
+  gyb_sales_project_full:
+    +materialized: view
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+seeds:
+  +catalog: workspace
+  +schema: analytics

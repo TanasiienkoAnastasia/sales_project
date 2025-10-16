@@ -1,0 +1,466 @@
+[0m16:05:26.623456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d481c8880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d47447b50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d480901c0>]}
+
+
+============================== 16:05:26.883239 | d8c0ff95-ae12-4c02-995c-a733bd5dcc5e ==============================
+[0m16:05:26.883239 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:05:26.884814 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'debug': 'False', 'target_path': 'None', 'introspect': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'static_parser': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'version_check': 'True', 'fail_fast': 'False', 'no_print': 'None', 'printer_width': '80', 'partial_parse': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs'}
+[0m16:05:26.893980 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:05:26.894886 [info ] [MainThread]: python version: 3.10.12
+[0m16:05:26.895794 [info ] [MainThread]: python path: /local_disk0/.ephemeral_nfs/envs/pythonEnv-fb7f1253-4861-40c3-9ebb-0e78ef5d2db3/bin/python
+[0m16:05:26.896722 [info ] [MainThread]: os info: Linux-5.15.0-1092-aws-x86_64-with-glibc2.35
+[0m16:05:26.897596 [info ] [MainThread]: Using profiles dir at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt
+[0m16:05:26.898443 [info ] [MainThread]: Using profiles.yml file at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml
+[0m16:05:26.899150 [info ] [MainThread]: Using dbt_project.yml file at /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/dbt_project.yml
+[0m16:05:26.906796 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:05:26.907782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'd8c0ff95-ae12-4c02-995c-a733bd5dcc5e', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d47241720>]}
+[0m16:05:26.908832 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:05:26.909691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'd8c0ff95-ae12-4c02-995c-a733bd5dcc5e', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d472416f0>]}
+[0m16:05:27.052863 [info ] [MainThread]: Configuration:
+[0m16:05:27.054103 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m16:05:27.055118 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:05:27.056143 [info ] [MainThread]: Required dependencies:
+[0m16:05:27.057160 [debug] [MainThread]: Executing "git --help"
+[0m16:05:27.060319 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:05:27.288822 [debug] [MainThread]: STDERR: "b''"
+[0m16:05:27.290302 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:05:27.300095 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:05:27.301498 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:05:27.302664 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:05:27.304237 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:05:27.306384 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 1.3077323, "process_in_blocks": "15008", "process_kernel_time": 0.144934, "process_mem_max_rss": "97420", "process_out_blocks": "0", "process_user_time": 1.666714}
+[0m16:05:27.307831 [debug] [MainThread]: Command `dbt debug` failed at 16:05:27.307645 after 1.31 seconds
+[0m16:05:27.309037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d481c8880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d48044e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f1d480901c0>]}
+[0m16:05:27.310262 [debug] [MainThread]: Flushing usage events
+[0m16:05:27.429671 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:44:00.635841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f854aac8880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f854a9901c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8549d473a0>]}
+
+
+============================== 16:44:00.640775 | 55f46a11-6ea8-478b-9192-cc095c7d8e1b ==============================
+[0m16:44:00.640775 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:44:00.642005 [debug] [MainThread]: running dbt with arguments {'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt', 'warn_error': 'None', 'use_colors': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'fail_fast': 'False', 'quiet': 'False', 'introspect': 'True', 'write_json': 'True', 'printer_width': '80', 'version_check': 'True', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m16:44:00.652808 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:44:00.653807 [info ] [MainThread]: python version: 3.10.12
+[0m16:44:00.654705 [info ] [MainThread]: python path: /local_disk0/.ephemeral_nfs/envs/pythonEnv-fb7f1253-4861-40c3-9ebb-0e78ef5d2db3/bin/python
+[0m16:44:00.655701 [info ] [MainThread]: os info: Linux-5.15.0-1092-aws-x86_64-with-glibc2.35
+[0m16:44:00.656742 [info ] [MainThread]: Using profiles dir at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt
+[0m16:44:00.657767 [info ] [MainThread]: Using profiles.yml file at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml
+[0m16:44:00.658760 [info ] [MainThread]: Using dbt_project.yml file at /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/dbt_project.yml
+[0m16:44:00.669450 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:44:00.670425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '55f46a11-6ea8-478b-9192-cc095c7d8e1b', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8549b41960>]}
+[0m16:44:00.671392 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:44:00.672278 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '55f46a11-6ea8-478b-9192-cc095c7d8e1b', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f8549b41990>]}
+[0m16:44:00.797931 [info ] [MainThread]: Configuration:
+[0m16:44:00.799281 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m16:44:00.800331 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:44:00.801246 [info ] [MainThread]: Required dependencies:
+[0m16:44:00.802269 [debug] [MainThread]: Executing "git --help"
+[0m16:44:00.804886 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:44:01.015027 [debug] [MainThread]: STDERR: "b''"
+[0m16:44:01.016084 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:44:01.017259 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:44:01.018267 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:44:01.019157 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:44:01.020294 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:44:01.021941 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 1.7188276, "process_in_blocks": "0", "process_kernel_time": 0.130915, "process_mem_max_rss": "97404", "process_out_blocks": "0", "process_user_time": 1.642379}
+[0m16:44:01.023061 [debug] [MainThread]: Command `dbt debug` failed at 16:44:01.022936 after 1.72 seconds
+[0m16:44:01.023999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f854aac8880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f854a990340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f854d9b7af0>]}
+[0m16:44:01.025019 [debug] [MainThread]: Flushing usage events
+[0m16:44:01.126420 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:46:46.153242 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446e6e0880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446e5a41c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446d9333a0>]}
+
+
+============================== 16:46:46.159485 | b295429f-10d9-4b99-944b-1c9cbcd5d6f9 ==============================
+[0m16:46:46.159485 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:46:46.160894 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'log_cache_events': 'False', 'debug': 'False', 'log_format': 'default', 'fail_fast': 'False', 'version_check': 'True', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs', 'invocation_command': 'dbt debug', 'cache_selected_only': 'False', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'warn_error': 'None', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'printer_width': '80', 'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt'}
+[0m16:46:46.170139 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:46:46.171246 [info ] [MainThread]: python version: 3.10.12
+[0m16:46:46.172245 [info ] [MainThread]: python path: /local_disk0/.ephemeral_nfs/envs/pythonEnv-fb7f1253-4861-40c3-9ebb-0e78ef5d2db3/bin/python
+[0m16:46:46.173387 [info ] [MainThread]: os info: Linux-5.15.0-1092-aws-x86_64-with-glibc2.35
+[0m16:46:46.174397 [info ] [MainThread]: Using profiles dir at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt
+[0m16:46:46.175348 [info ] [MainThread]: Using profiles.yml file at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml
+[0m16:46:46.176417 [info ] [MainThread]: Using dbt_project.yml file at /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/dbt_project.yml
+[0m16:46:46.185504 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:46:46.186559 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'b295429f-10d9-4b99-944b-1c9cbcd5d6f9', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446d72d960>]}
+[0m16:46:46.187647 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:46:46.188711 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'b295429f-10d9-4b99-944b-1c9cbcd5d6f9', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446d72d990>]}
+[0m16:46:46.323182 [info ] [MainThread]: Configuration:
+[0m16:46:46.325111 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m16:46:46.326106 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:46:46.327128 [info ] [MainThread]: Required dependencies:
+[0m16:46:46.328196 [debug] [MainThread]: Executing "git --help"
+[0m16:46:46.331389 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:46:46.558425 [debug] [MainThread]: STDERR: "b''"
+[0m16:46:46.560007 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:46:46.561246 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:46:46.562348 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:46:46.563804 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:46:46.565237 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:46:46.566809 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.9658367, "process_in_blocks": "0", "process_kernel_time": 0.071973, "process_mem_max_rss": "96868", "process_out_blocks": "0", "process_user_time": 1.627288}
+[0m16:46:46.567947 [debug] [MainThread]: Command `dbt debug` failed at 16:46:46.567804 after 0.97 seconds
+[0m16:46:46.568942 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446e6e0880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f446e5a4340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f44715cfaf0>]}
+[0m16:46:46.569871 [debug] [MainThread]: Flushing usage events
+[0m16:46:46.661947 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:47:16.431637 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531e778880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531e6401c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531d9f73a0>]}
+
+
+============================== 16:47:16.437263 | ce9ebd65-7037-418f-b104-f65bb8c4e3f7 ==============================
+[0m16:47:16.437263 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:47:16.438655 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'write_json': 'True', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs', 'quiet': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'warn_error': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'log_format': 'default', 'static_parser': 'True', 'debug': 'False', 'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt', 'empty': 'None', 'cache_selected_only': 'False', 'no_print': 'None', 'use_experimental_parser': 'False'}
+[0m16:47:16.448108 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:47:16.449160 [info ] [MainThread]: python version: 3.10.12
+[0m16:47:16.449970 [info ] [MainThread]: python path: /local_disk0/.ephemeral_nfs/envs/pythonEnv-fb7f1253-4861-40c3-9ebb-0e78ef5d2db3/bin/python
+[0m16:47:16.450875 [info ] [MainThread]: os info: Linux-5.15.0-1092-aws-x86_64-with-glibc2.35
+[0m16:47:16.451775 [info ] [MainThread]: Using profiles dir at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt
+[0m16:47:16.452634 [info ] [MainThread]: Using profiles.yml file at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml
+[0m16:47:16.453448 [info ] [MainThread]: Using dbt_project.yml file at /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/dbt_project.yml
+[0m16:47:16.462499 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:47:16.463721 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'ce9ebd65-7037-418f-b104-f65bb8c4e3f7', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531d7f1960>]}
+[0m16:47:16.464868 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:47:16.465953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'ce9ebd65-7037-418f-b104-f65bb8c4e3f7', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531d7f1990>]}
+[0m16:47:16.616784 [info ] [MainThread]: Configuration:
+[0m16:47:16.618270 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m16:47:16.619316 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:47:16.620246 [info ] [MainThread]: Required dependencies:
+[0m16:47:16.621211 [debug] [MainThread]: Executing "git --help"
+[0m16:47:16.624015 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:47:16.726228 [debug] [MainThread]: STDERR: "b''"
+[0m16:47:16.727364 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:47:16.728706 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m16:47:16.729770 [info ] [MainThread]: [31m1 check failed:[0m
+[0m16:47:16.730618 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m16:47:16.731866 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:47:16.733646 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.72938186, "process_in_blocks": "0", "process_kernel_time": 0.084207, "process_mem_max_rss": "97444", "process_out_blocks": "0", "process_user_time": 1.563786}
+[0m16:47:16.734858 [debug] [MainThread]: Command `dbt debug` failed at 16:47:16.734731 after 0.73 seconds
+[0m16:47:16.735814 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531e778880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f531e640340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f5321677af0>]}
+[0m16:47:16.736916 [debug] [MainThread]: Flushing usage events
+[0m16:47:16.834458 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:54:25.961856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc9fb94850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc9ec13ee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc9ec10040>]}
+
+
+============================== 16:54:25.967341 | 1c346483-3abf-4673-8c0c-227439dff733 ==============================
+[0m16:54:25.967341 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:54:25.968713 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'no_print': 'None', 'debug': 'False', 'warn_error': 'None', 'cache_selected_only': 'False', 'introspect': 'True', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs', 'log_format': 'default', 'invocation_command': 'dbt debug --profiles-dir /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt --profile databricks-dev', 'empty': 'None', 'quiet': 'False', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'target_path': 'None', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'printer_width': '80', 'use_experimental_parser': 'False'}
+[0m16:54:25.977823 [info ] [MainThread]: dbt version: 1.10.11
+[0m16:54:25.978808 [info ] [MainThread]: python version: 3.10.12
+[0m16:54:25.979690 [info ] [MainThread]: python path: /local_disk0/.ephemeral_nfs/envs/pythonEnv-fb7f1253-4861-40c3-9ebb-0e78ef5d2db3/bin/python
+[0m16:54:25.980675 [info ] [MainThread]: os info: Linux-5.15.0-1092-aws-x86_64-with-glibc2.35
+[0m16:54:27.083437 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:54:27.085214 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:54:27.086311 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:54:27.686503 [info ] [MainThread]: Using profiles dir at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt
+[0m16:54:27.687903 [info ] [MainThread]: Using profiles.yml file at /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt/profiles.yml
+[0m16:54:27.688994 [info ] [MainThread]: Using dbt_project.yml file at /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/dbt_project.yml
+[0m16:54:27.689991 [info ] [MainThread]: adapter type: databricks
+[0m16:54:27.690873 [info ] [MainThread]: adapter version: 1.10.12
+[0m16:54:27.697226 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:54:27.698253 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '1c346483-3abf-4673-8c0c-227439dff733', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc8a0af1c0>]}
+[0m16:54:27.699333 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:54:27.700371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '1c346483-3abf-4673-8c0c-227439dff733', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc8a0af190>]}
+[0m16:54:27.828553 [info ] [MainThread]: Configuration:
+[0m16:54:27.829861 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m16:54:27.830884 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m16:54:27.831852 [info ] [MainThread]: Required dependencies:
+[0m16:54:27.832876 [debug] [MainThread]: Executing "git --help"
+[0m16:54:27.835953 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m16:54:27.941219 [debug] [MainThread]: STDERR: "b''"
+[0m16:54:27.942337 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m16:54:27.943374 [info ] [MainThread]: Connection:
+[0m16:54:27.944320 [info ] [MainThread]:   host: dbc-7b2b3ae5-9945.cloud.databricks.com
+[0m16:54:27.945215 [info ] [MainThread]:   http_path: /sql/1.0/warehouses/dd21a5582f089f4d
+[0m16:54:27.946084 [info ] [MainThread]:   catalog: workspace
+[0m16:54:27.946960 [info ] [MainThread]:   schema: analytics
+[0m16:54:27.947988 [info ] [MainThread]: Registered adapter: databricks=1.10.12
+[0m16:54:28.111833 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=debug) - Creating connection
+[0m16:54:28.114072 [debug] [MainThread]: Acquiring new databricks connection 'debug'
+[0m16:54:28.115258 [debug] [MainThread]: Using databricks connection "debug"
+[0m16:54:28.116134 [debug] [MainThread]: On debug: select 1 as id
+[0m16:54:28.117060 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m16:54:28.337114 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f0aab0-c73d-1c48-bdb3-8677df3c1bc2) - Created
+[0m16:54:34.448001 [debug] [MainThread]: SQL status: OK in 6.330 seconds
+[0m16:54:34.450566 [debug] [MainThread]: Databricks adapter: Cursor(session-id=01f0aab0-c73d-1c48-bdb3-8677df3c1bc2, command-id=01f0aab0-c751-1ee8-8017-a0f2dea367cf) - Closing
+[0m16:54:34.531386 [debug] [MainThread]: On debug: Close
+[0m16:54:34.532628 [debug] [MainThread]: Databricks adapter: Connection(session-id=01f0aab0-c73d-1c48-bdb3-8677df3c1bc2) - Closing
+[0m16:54:34.602282 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m16:54:34.603676 [info ] [MainThread]: [32mAll checks passed![0m
+[0m16:54:34.605005 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:54:34.606769 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 9.323988, "process_in_blocks": "2976", "process_kernel_time": 0.427171, "process_mem_max_rss": "215380", "process_out_blocks": "8", "process_user_time": 2.934459}
+[0m16:54:34.607890 [debug] [MainThread]: Command `dbt debug` succeeded at 16:54:34.607761 after 9.33 seconds
+[0m16:54:34.608801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc9fb94850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc8a262cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7fcc8a0ad8d0>]}
+[0m16:54:34.609787 [debug] [MainThread]: Flushing usage events
+[0m16:54:34.710301 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:54:36.822240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3765030850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3764048df0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3764049930>]}
+
+
+============================== 16:54:36.827547 | 416faaf4-38ff-4134-91cd-8171f74e90de ==============================
+[0m16:54:36.827547 [info ] [MainThread]: Running with dbt=1.10.11
+[0m16:54:36.828862 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'introspect': 'True', 'static_parser': 'True', 'no_print': 'None', 'cache_selected_only': 'False', 'profiles_dir': '/home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt', 'log_cache_events': 'False', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'empty': 'None', 'quiet': 'False', 'invocation_command': 'dbt seed --profiles-dir /home/spark-fb7f1253-4861-40c3-9ebb-0e/.dbt --profile databricks-dev', 'target_path': 'None', 'fail_fast': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'printer_width': '80', 'log_path': '/Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/logs', 'version_check': 'True'}
+[0m16:54:37.701710 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m16:54:37.703066 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m16:54:37.704073 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m16:54:38.281541 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `source-paths` config has been renamed to `model-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:54:38.283193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374b6ecfa0>]}
+[0m16:54:38.284498 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+The `data-paths` config has been renamed to `seed-paths`. Please update your
+`dbt_project.yml` configuration to reflect this change.
+[0m16:54:38.285508 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374b6ed270>]}
+[0m16:54:38.520731 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f37667f6c20>]}
+[0m16:54:38.601035 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f37642af4c0>]}
+[0m16:54:38.602714 [info ] [MainThread]: Registered adapter: databricks=1.10.12
+[0m16:54:38.759899 [debug] [MainThread]: checksum: 37f9a537c6fd7da3f8e0dd3f5a6d50e3021129e2cbb2747e9102bcc93effc31a, vars: {}, profile: databricks-dev, target: , version: 1.10.11
+[0m16:54:38.762113 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m16:54:38.763179 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374b48e380>]}
+[0m16:54:42.866715 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `expression_is_true`. Arguments to generic
+tests should be nested under the `arguments` property.`
+[0m16:54:42.868266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374a6f99c0>]}
+[0m16:54:43.162783 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374a5b5330>]}
+[0m16:54:43.466295 [debug] [MainThread]: Wrote artifact WritableManifest to /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/target/manifest.json
+[0m16:54:43.469561 [debug] [MainThread]: Wrote artifact SemanticManifest to /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/target/semantic_manifest.json
+[0m16:54:43.479207 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374a783310>]}
+[0m16:54:43.480172 [info ] [MainThread]: Found 2 models, 3 analyses, 1 seed, 4 data tests, 688 macros
+[0m16:54:43.481203 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374a7a3880>]}
+[0m16:54:43.483539 [info ] [MainThread]: 
+[0m16:54:43.484406 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:54:43.485241 [info ] [MainThread]: 
+[0m16:54:43.486239 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m16:54:43.487072 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m16:54:43.488609 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_workspace) - Creating connection
+[0m16:54:43.489488 [debug] [ThreadPool]: Acquiring new databricks connection 'list_workspace'
+[0m16:54:43.502814 [debug] [ThreadPool]: Using databricks connection "list_workspace"
+[0m16:54:43.503727 [debug] [ThreadPool]: On list_workspace: /* {"app": "dbt", "dbt_version": "1.10.11", "dbt_databricks_version": "1.10.12", "databricks_sql_connector_version": "4.0.5", "profile_name": "databricks-dev", "target_name": "dev", "connection_name": "list_workspace"} */
+
+    show databases
+  
+[0m16:54:43.504516 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:54:43.578986 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d05e-1435-b396-7317075f26eb) - Created
+[0m16:54:44.082482 [debug] [ThreadPool]: SQL status: OK in 0.580 seconds
+[0m16:54:44.088957 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f0aab0-d05e-1435-b396-7317075f26eb, command-id=01f0aab0-d068-114f-8b4f-6f8ddf99781a) - Closing
+[0m16:54:44.090418 [debug] [ThreadPool]: On list_workspace: Close
+[0m16:54:44.091489 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d05e-1435-b396-7317075f26eb) - Closing
+[0m16:54:44.148157 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=create_workspace_analytics_analytics) - Creating connection
+[0m16:54:44.149822 [debug] [ThreadPool]: Acquiring new databricks connection 'create_workspace_analytics_analytics'
+[0m16:54:44.151378 [debug] [ThreadPool]: Creating schema "database: "workspace"
+schema: "analytics_analytics"
+"
+[0m16:54:44.160112 [debug] [ThreadPool]: Using databricks connection "create_workspace_analytics_analytics"
+[0m16:54:44.161283 [debug] [ThreadPool]: On create_workspace_analytics_analytics: /* {"app": "dbt", "dbt_version": "1.10.11", "dbt_databricks_version": "1.10.12", "databricks_sql_connector_version": "4.0.5", "profile_name": "databricks-dev", "target_name": "dev", "connection_name": "create_workspace_analytics_analytics"} */
+create schema if not exists `workspace`.`analytics_analytics`
+  
+[0m16:54:44.162495 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:54:44.207962 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d0c3-1100-ba0b-1090f4118680) - Created
+[0m16:54:44.756304 [debug] [ThreadPool]: SQL status: OK in 0.590 seconds
+[0m16:54:44.758271 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f0aab0-d0c3-1100-ba0b-1090f4118680, command-id=01f0aab0-d0c7-1a36-ab78-ad62365f159e) - Closing
+[0m16:54:44.759463 [debug] [ThreadPool]: On create_workspace_analytics_analytics: Close
+[0m16:54:44.760374 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d0c3-1100-ba0b-1090f4118680) - Closing
+[0m16:54:44.813619 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_workspace_analytics) - Creating connection
+[0m16:54:44.814587 [debug] [ThreadPool]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=list_workspace_analytics_analytics) - Creating connection
+[0m16:54:44.815997 [debug] [ThreadPool]: Acquiring new databricks connection 'list_workspace_analytics'
+[0m16:54:44.817009 [debug] [ThreadPool]: Acquiring new databricks connection 'list_workspace_analytics_analytics'
+[0m16:54:44.827073 [debug] [ThreadPool]: Using databricks connection "list_workspace_analytics"
+[0m16:54:44.830653 [debug] [ThreadPool]: Using databricks connection "list_workspace_analytics_analytics"
+[0m16:54:44.831613 [debug] [ThreadPool]: On list_workspace_analytics: /* {"app": "dbt", "dbt_version": "1.10.11", "dbt_databricks_version": "1.10.12", "databricks_sql_connector_version": "4.0.5", "profile_name": "databricks-dev", "target_name": "dev", "connection_name": "list_workspace_analytics"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'workspace' 
+  AND table_schema = 'analytics'
+
+  
+[0m16:54:44.832542 [debug] [ThreadPool]: On list_workspace_analytics_analytics: /* {"app": "dbt", "dbt_version": "1.10.11", "dbt_databricks_version": "1.10.12", "databricks_sql_connector_version": "4.0.5", "profile_name": "databricks-dev", "target_name": "dev", "connection_name": "list_workspace_analytics_analytics"} */
+
+    
+SELECT
+  table_name,
+  if(table_type IN ('EXTERNAL', 'MANAGED', 'MANAGED_SHALLOW_CLONE', 'EXTERNAL_SHALLOW_CLONE'), 'table', lower(table_type)) AS table_type,
+  lower(data_source_format) AS file_format,
+  table_owner,
+  if(
+    table_type IN (
+      'EXTERNAL',
+      'MANAGED',
+      'MANAGED_SHALLOW_CLONE',
+      'EXTERNAL_SHALLOW_CLONE'
+    ),
+    lower(table_type),
+    NULL
+  ) AS databricks_table_type
+FROM `system`.`information_schema`.`tables`
+WHERE table_catalog = 'workspace' 
+  AND table_schema = 'analytics_analytics'
+
+  
+[0m16:54:44.833761 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:54:44.834875 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:54:44.885935 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d12a-132f-ad3c-80e36e8e6e6f) - Created
+[0m16:54:44.904233 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d128-1d47-9ed2-b4cf348e2706) - Created
+[0m16:54:45.817843 [debug] [ThreadPool]: SQL status: OK in 0.980 seconds
+[0m16:54:45.818602 [debug] [ThreadPool]: SQL status: OK in 0.980 seconds
+[0m16:54:45.821741 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f0aab0-d128-1d47-9ed2-b4cf348e2706, command-id=01f0aab0-d132-1074-af88-51665fd45a7b) - Closing
+[0m16:54:45.824590 [debug] [ThreadPool]: Databricks adapter: Cursor(session-id=01f0aab0-d12a-132f-ad3c-80e36e8e6e6f, command-id=01f0aab0-d12e-1e56-b115-48ab6e91e171) - Closing
+[0m16:54:45.825535 [debug] [ThreadPool]: On list_workspace_analytics: Close
+[0m16:54:45.826866 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d128-1d47-9ed2-b4cf348e2706) - Closing
+[0m16:54:45.888513 [debug] [ThreadPool]: On list_workspace_analytics_analytics: Close
+[0m16:54:45.889736 [debug] [ThreadPool]: Databricks adapter: Connection(session-id=01f0aab0-d12a-132f-ad3c-80e36e8e6e6f) - Closing
+[0m16:54:45.951828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f376504a410>]}
+[0m16:54:45.955837 [debug] [Thread-1 (]: Began running node seed.gyb_sales_project_full.sales_data
+[0m16:54:45.957145 [info ] [Thread-1 (]: 1 of 1 START seed file analytics_analytics.sales_data .......................... [RUN]
+[0m16:54:45.958460 [debug] [Thread-1 (]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=seed.gyb_sales_project_full.sales_data) - Creating connection
+[0m16:54:45.959416 [debug] [Thread-1 (]: Acquiring new databricks connection 'seed.gyb_sales_project_full.sales_data'
+[0m16:54:45.960313 [debug] [Thread-1 (]: Began compiling node seed.gyb_sales_project_full.sales_data
+[0m16:54:45.961220 [debug] [Thread-1 (]: Began executing node seed.gyb_sales_project_full.sales_data
+[0m16:54:45.970433 [warn ] [Thread-1 (]: [[33mWARNING[0m]: Use revamped materializations based on separating create and insert.  This allows more performant column comments, as well as new column features.
+You may opt into the new behavior sooner by setting `flags.use_materialization_v2` to `True` in `dbt_project.yml`.
+Visit https://docs.getdbt.com/reference/global-configs/behavior-changes for more information.
+[0m16:54:45.971504 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'BehaviorChangeEvent', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374aaf1990>]}
+[0m16:54:45.995764 [debug] [Thread-1 (]: Compilation Error in seed sales_data (seeds/sales_data.csv)
+  Row 0 has 6 values, but Table only has 1 columns.
+  
+  > in macro create_seed_v1 (macros/materializations/seeds/seeds.sql)
+  > called by macro materialization_seed_databricks (macros/materializations/seeds/seeds.sql)
+  > called by seed sales_data (seeds/sales_data.csv)
+[0m16:54:45.998304 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '416faaf4-38ff-4134-91cd-8171f74e90de', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374a6131c0>]}
+[0m16:54:45.999357 [error] [Thread-1 (]: 1 of 1 ERROR loading seed file analytics_analytics.sales_data .................. [[31mERROR[0m in 0.04s]
+[0m16:54:46.000545 [debug] [Thread-1 (]: Finished running node seed.gyb_sales_project_full.sales_data
+[0m16:54:46.002162 [debug] [Thread-7 (]: Marking all children of 'seed.gyb_sales_project_full.sales_data' to be skipped because of status 'error'.  Reason: Compilation Error in seed sales_data (seeds/sales_data.csv)
+  Row 0 has 6 values, but Table only has 1 columns.
+  
+  > in macro create_seed_v1 (macros/materializations/seeds/seeds.sql)
+  > called by macro materialization_seed_databricks (macros/materializations/seeds/seeds.sql)
+  > called by seed sales_data (seeds/sales_data.csv).
+[0m16:54:46.004558 [debug] [MainThread]: Databricks adapter: DatabricksDBTConnection(session-id=None, name=master) - Creating connection
+[0m16:54:46.005413 [debug] [MainThread]: Acquiring new databricks connection 'master'
+[0m16:54:46.006349 [info ] [MainThread]: 
+[0m16:54:46.007208 [info ] [MainThread]: Finished running 1 seed in 0 hours 0 minutes and 2.52 seconds (2.52s).
+[0m16:54:46.008427 [debug] [MainThread]: Command end result
+[0m16:54:46.062813 [debug] [MainThread]: Wrote artifact WritableManifest to /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/target/manifest.json
+[0m16:54:46.066218 [debug] [MainThread]: Wrote artifact SemanticManifest to /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/target/semantic_manifest.json
+[0m16:54:46.074738 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Workspace/Users/nastyalivesindream@gmail.com/gyb_sales_project_full/target/run_results.json
+[0m16:54:46.075551 [info ] [MainThread]: 
+[0m16:54:46.076543 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m16:54:46.077479 [info ] [MainThread]: 
+[0m16:54:46.078409 [error] [MainThread]: [31mFailure in seed sales_data (seeds/sales_data.csv)[0m
+[0m16:54:46.088771 [error] [MainThread]:   Compilation Error in seed sales_data (seeds/sales_data.csv)
+  Row 0 has 6 values, but Table only has 1 columns.
+  
+  > in macro create_seed_v1 (macros/materializations/seeds/seeds.sql)
+  > called by macro materialization_seed_databricks (macros/materializations/seeds/seeds.sql)
+  > called by seed sales_data (seeds/sales_data.csv)
+[0m16:54:46.089715 [info ] [MainThread]: 
+[0m16:54:46.090730 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m16:54:46.091974 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ConfigSourcePathDeprecation: 1 occurrence
+- ConfigDataPathDeprecation: 1 occurrence
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m16:54:46.093875 [debug] [MainThread]: Resource report: {"command_name": "seed", "command_success": false, "command_wall_clock_time": 9.353015, "process_in_blocks": "896", "process_kernel_time": 0.408105, "process_mem_max_rss": "239136", "process_out_blocks": "0", "process_user_time": 6.402774}
+[0m16:54:46.095313 [debug] [MainThread]: Command `dbt seed` failed at 16:54:46.095136 after 9.35 seconds
+[0m16:54:46.096533 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3765030850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374aac0fa0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f374aac39d0>]}
+[0m16:54:46.097557 [debug] [MainThread]: Flushing usage events
+[0m16:54:46.210018 [debug] [MainThread]: An error was encountered while trying to flush usage events
